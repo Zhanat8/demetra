@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demetra — салон красоты в вашем городе</title>
+  <meta name="description"
+    content="Салон красоты Demetra в вашем городе: женский и мужской залы, перманентный макияж, ресницы и брови. Прайс-лист и запись.">
+  <meta name="theme-color" content="#050505">
+  <!-- Демо-версия: закрыта от поисковиков. При запуске на реальном домене удалить эту строку
+       и добавить canonical, og:url и og:image с абсолютными ссылками -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="placeholder.svg">
+  <link rel="apple-touch-icon" href="placeholder.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Demetra — салон красоты в вашем городе">
+  <meta property="og:description"
+    content="Женский и мужской залы, перманентный макияж, ресницы и брови. Прайс-лист и запись.">
+  <meta property="og:locale" content="ru_RU">
+
+  <!-- Помечаем, что JavaScript работает: от этого зависит мобильное меню -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Prata&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top" aria-label="Demetra, наверх"><img src="placeholder.svg" alt="" width="44" height="44"><span>Demetra</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" aria-label="Разделы">
+        <a href="#prices">Прайс-лист</a>
+        <a href="#contacts">Контакты</a>
+        <a class="btn btn-sm" href="tel:+70000000000">Записаться</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <img class="hero-logo" src="placeholder.svg" alt="Логотип салона Demetra" width="300" height="300" fetchpriority="high" decoding="async">
+      <h1>Стрижки, окрашивание, перманент и ресницы</h1>
+      <p class="hero-lead">Женский и мужской залы в вашем городе, отдельный мастер по перманенту и ресницам. Ниже полный прайс-лист.</p>
+      <div class="btns">
+        <a class="btn" href="tel:+70000000000">Записаться по телефону</a>
+        <a class="btn btn-ghost" href="#prices">Прайс-лист</a>
+      </div>
+      <p class="hero-info"><span>Город, ул. Примерная, 1</span><span>Ежедневно 10:00–20:00</span></p>
+    </div>
+  </header>
+
+  <section class="perks" aria-label="Преимущества">
+    <ul class="wrap">
+      <li><b>Женский и мужской залы</b><span>стрижки, окрашивание, укладки</span></li>
+      <li><b>Перманент, ресницы, брови</b><span>отдельный мастер</span></li>
+      <li><b>Запись по телефону</b><span>+7 (000) 000-00-00</span></li>
+    </ul>
+  </section>
+
+  <main>
+    <section id="prices">
+      <div class="wrap">
+        <h2>Прайс-лист</h2>
+        <p class="lead">Цены в рублях.</p>
+
+        <nav class="chips" aria-label="Разделы прайс-листа">
+          <a href="#price-women">Женский зал</a>
+          <a href="#price-men">Мужской зал</a>
+          <a href="#price-permanent">Перманент и ресницы</a>
+        </nav>
+
+        <div class="group-list">
+
+          <div class="group" id="price-women">
+            <h3>Женский зал</h3>
+            <div class="scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Услуга</th>
+                    <th scope="col">Короткие</th>
+                    <th scope="col">Средние</th>
+                    <th scope="col">Длинные</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Стрижка с подсушкой</td>
+                    <td>1100</td>
+                    <td>1200</td>
+                    <td>1500</td>
+                  </tr>
+                  <tr>
+                    <td>Стрижка чёлки</td>
+                    <td colspan="3">200</td>
+                  </tr>
+                  <tr>
+                    <td>Укладка волос</td>
+                    <td>800</td>
+                    <td>900</td>
+                    <td>1000</td>
+                  </tr>
+                  <tr>
+                    <td>Мелирование</td>
+                    <td>от 1200</td>
+                    <td>от 1500</td>
+                    <td>от 2500</td>
+                  </tr>
+                  <tr>
+                    <td>Смывка кислотная</td>
+                    <td>—</td>
+                    <td>2500</td>
+                    <td>3000</td>
+                  </tr>
+                  <tr>
+                    <td>Причёска с материалами</td>
+                    <td>2000</td>
+                    <td>3000</td>
+                    <td>4000</td>
+                  </tr>
+                  <tr>
+                    <td>Кудри</td>
+                    <td colspan="3">от 2500</td>
+                  </tr>
+                  <tr>
+                    <td>Мытьё головы</td>
+                    <td>50</td>
+                    <td>100</td>
+                    <td>150</td>
+                  </tr>
+                  <tr>
+                    <td>Простое окрашивание</td>
+                    <td>от 1000</td>
+                    <td>от 1200</td>
+                    <td>от 1500</td>
+                  </tr>
+                  <tr>
+                    <td>Сложное окрашивание</td>
+                    <td>от 2500</td>
+                    <td>от 3500</td>
+                    <td>от 4500</td>
+                  </tr>
+                  <tr>
+                    <td>Биозавивка</td>
+                    <td>2500</td>
+                    <td>3000</td>
+                    <td>3500</td>
+                  </tr>
+                  <tr>
+                    <td>Уход</td>
+                    <td colspan="3">150 / 200</td>
+                  </tr>
+                  <tr>
+                    <td>Маска, ламинирование</td>
+                    <td colspan="3">700 / 1000</td>
+                  </tr>
+                  <tr>
+                    <td>Брови: окрашивание / коррекция</td>
+                    <td colspan="3">300 / 300</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note">Стоимость окрашивания указана без учёта материала.</p>
+          </div>
+
+          <div class="group-pair">
+            <div class="group" id="price-men">
+              <h3>Мужской зал</h3>
+              <table class="simple">
+                <tbody>
+                  <tr>
+                    <td>Наголо</td>
+                    <td>100</td>
+                  </tr>
+                  <tr>
+                    <td>Модельная стрижка</td>
+                    <td>700</td>
+                  </tr>
+                  <tr>
+                    <td>Мытьё головы</td>
+                    <td>100</td>
+                  </tr>
+                  <tr>
+                    <td>Детская стрижка</td>
+                    <td>500</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="group" id="price-permanent">
+              <h3>Перманент и ресницы</h3>
+              <table class="simple">
+                <tbody>
+                  <tr>
+                    <td>Перманент, все зоны</td>
+                    <td>5000</td>
+                  </tr>
+                  <tr>
+                    <td>Коррекция перманента</td>
+                    <td>2500</td>
+                  </tr>
+                  <tr>
+                    <td>Окрашивание / коррекция бровей</td>
+                    <td>800</td>
+                  </tr>
+                  <tr>
+                    <td>Долговременная укладка бровей</td>
+                    <td>1200</td>
+                  </tr>
+                  <tr>
+                    <td>Ламинирование ресниц</td>
+                    <td>1200</td>
+                  </tr>
+                  <tr>
+                    <td>Ламинирование ресниц + ботокс</td>
+                    <td>300</td>
+                  </tr>
+                  <tr>
+                    <td>Окрашивание ресниц</td>
+                    <td>400</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="wrap">
+        <h2>Как записаться</h2>
+        <p class="lead">Позвоните или напишите, администратор подберёт время и мастера.</p>
+        <dl>
+          <dt>Телефон</dt>
+          <!-- TODO: подставить реальный номер -->
+          <dd><a href="tel:+70000000000">+7 (000) 000-00-00</a></dd>
+
+          <dt>Адрес</dt>
+          <!-- TODO: подставить адрес из 2ГИС -->
+          <dd>Город, ул. Примерная, 1, офис 1</dd>
+
+          <dt>Часы работы</dt>
+          <!-- TODO: подставить график -->
+          <dd>10:00 – 20:00</dd>
+        </dl>
+        <!-- TODO: подставить номер WhatsApp в формате 7XXXXXXXXXX (без + и пробелов) -->
+        <div class="btns">
+          <a class="btn" href="tel:+70000000000">Позвонить</a>
+          <a class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer">Как добраться</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="btn fab" href="tel:+70000000000">Записаться</a>
+
+  <footer>
+    <div class="wrap">
+      <p>Demetra Beauty Salon, Город</p>
+      <!-- Убрать эту строку при передаче сайта владельцу -->
+      <p class="demo-note">Демонстрационная версия сайта. Не является официальным сайтом салона.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+  <!-- TODO: заменить контакты и адрес на реальные -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Demetra Beauty Salon",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Город",
+      "streetAddress": "ул. Примерная, 1"
+    },
+    "telephone": "+7 (000) 000-00-00",
+    "openingHours": "Mo-Su 10:00-20:00",
+    "priceRange": "100–5000 ₽"
+  }
+  </script>
+
+</body>
+
+</html>

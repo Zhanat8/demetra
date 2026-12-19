@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#d9d9d9"/>
+<path d="M210 390l70-90 50 60 35-40 65 70z" fill="#b5b5b5"/>
+<circle cx="370" cy="240" r="28" fill="#b5b5b5"/>
+<text x="300" y="470" font-family="Arial,sans-serif" font-size="34" fill="#8a8a8a" text-anchor="middle">Фото</text>
+</svg>
